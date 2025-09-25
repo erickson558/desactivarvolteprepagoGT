@@ -1,71 +1,50 @@
 <?php
-header('Content-Type: text/plain');
-error_reporting(0);
-ini_set('display_errors', 0);
+// control.php — Compat: acciones por querystring
+// Compatible PHP 5.4.31
+$DATA_DIR     = __DIR__ . '/data';
+$ESTADO_JSON  = $DATA_DIR . '/estado.json';
+$PAUSAR_FLAG  = $DATA_DIR . '/pausar.txt';
+$DETENER_FLAG = $DATA_DIR . '/detener.txt';
 
-function limpiarEstados() {
-    $archivos = ['pausar.txt', 'detener.txt'];
-    foreach ($archivos as $archivo) {
-        if (file_exists($archivo)) {
-            if (!unlink($archivo)) {
-                return false;
-            }
-        }
-    }
-    return true;
-}
+if (!is_dir($DATA_DIR)) { @mkdir($DATA_DIR, 0777, true); }
 
-$accion = isset($_GET['accion']) ? trim($_GET['accion']) : '';
+$accion = isset($_GET['accion']) ? $_GET['accion'] : '';
 
 switch ($accion) {
-    case 'pausar':
-        if (file_put_contents('pausar.txt', '1') !== false) {
-            echo '🟡 Envío pausado correctamente';
-        } else {
-            echo '❌ Error al pausar el envío';
-        }
-        break;
-        
-    case 'reanudar':
-        if (file_exists('pausar.txt')) {
-            if (unlink('pausar.txt')) {
-                echo '🟢 Envío reanudado correctamente';
-            } else {
-                echo '❌ Error al reanudar el envío';
-            }
-        } else {
-            echo '⚠️ El envío no estaba pausado';
-        }
-        break;
-        
-    case 'detener':
-        if (file_put_contents('detener.txt', '1') !== false) {
-            if (file_exists('pausar.txt')) @unlink('pausar.txt');
-            echo '🔴 Envío detenido correctamente';
-        } else {
-            echo '❌ Error al detener el envío';
-        }
-        break;
-        
-    case 'limpiar':
-        if (limpiarEstados()) {
-            echo '🟢 Estados limpiados correctamente';
-        } else {
-            echo '❌ Error al limpiar estados';
-        }
-        break;
-        
-    case 'estado':
-        if (file_exists('detener.txt')) {
-            echo 'detenido';
-        } elseif (file_exists('pausar.txt')) {
-            echo 'pausado';
-        } else {
-            echo 'activo';
-        }
-        break;
-        
-    default:
-        echo '⚠️ Acción no válida';
+  case 'pausar':
+    @file_put_contents($PAUSAR_FLAG, '1');
+    header('Content-Type: text/plain; charset=UTF-8');
+    echo '⏸ Pausado';
+    break;
+
+  case 'reanudar':
+    @unlink($PAUSAR_FLAG);
+    header('Content-Type: text/plain; charset=UTF-8');
+    echo '▶ Reanudado';
+    break;
+
+  case 'detener':
+    @file_put_contents($DETENER_FLAG, '1');
+    header('Content-Type: text/plain; charset=UTF-8');
+    echo '⏹ Detener solicitado';
+    break;
+
+  case 'limpiar':
+    @unlink($PAUSAR_FLAG);
+    @unlink($DETENER_FLAG);
+    @unlink($ESTADO_JSON);
+    header('Content-Type: text/plain; charset=UTF-8');
+    echo '🧹 Estados limpiados';
+    break;
+
+  case 'estado':
+    // Devuelve 'detenido' si existe el flag detener
+    header('Content-Type: text/plain; charset=UTF-8');
+    if (file_exists($DETENER_FLAG)) echo 'detenido';
+    else echo 'activo';
+    break;
+
+  default:
+    header('Content-Type: application/json');
+    echo json_encode(array('ok'=>false,'error'=>'Acción no válida'));
 }
-?>

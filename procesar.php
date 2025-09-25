@@ -1,221 +1,258 @@
 <?php
-// Configuración inicial
-ini_set('max_execution_time', 0);
-date_default_timezone_set('America/Managua');
+// procesar.php — Lee archivo, envía XML por cada registro, inserta Usecase seleccionado y usa endpoint del select.
+// Compatible PHP 5.4.31
 
-// Configuración de buffers para salida en tiempo real
+date_default_timezone_set('America/Guatemala');
+
+$DATA_DIR     = __DIR__ . '/data';
+$ESTADO_JSON  = $DATA_DIR . '/estado.json';
+$PAUSAR_FLAG  = $DATA_DIR . '/pausar.txt';
+$DETENER_FLAG = $DATA_DIR . '/detener.txt';
+
+if (!is_dir($DATA_DIR)) { @mkdir($DATA_DIR, 0777, true); }
+
+// Limpia flags al iniciar
+@unlink($PAUSAR_FLAG);
+@unlink($DETENER_FLAG);
+
+// Helpers
+function write_estado($ruta, $arr){
+    $tmp = $ruta . '.tmp';
+    file_put_contents($tmp, json_encode($arr));
+    @rename($tmp, $ruta);
+}
+function ts(){ return '['.date('Y-m-d H:i:s').'] '; }
+function print_log($msg){
+    echo htmlspecialchars($msg, ENT_QUOTES, 'UTF-8') . "<br/>\n";
+    @ob_flush(); @flush();
+}
+
+// ====== Lee parámetros ======
 header('Content-Type: text/html; charset=UTF-8');
-ob_implicit_flush(true);
-while (ob_get_level()) ob_end_flush();
+echo "<!doctype html><html><head><meta charset='utf-8'><style>body{background:#0f1216;color:#a9f5a9;font-family:Consolas,monospace;font-size:14px} .err{color:#ff6b6b}</style></head><body>";
+echo ts()."Iniciando procesamiento…<br/>";
 
-function timestamp() {
-    $microtime = explode(' ', microtime());
-    $milis = str_pad((int)($microtime[0] * 1000), 3, '0', STR_PAD_LEFT);
-    return "[" . date('Y-m-d H:i:s') . ".$milis]";
+// endpoint: soporta select 'endpoint' o (si usaron "otro") el hidden ya llega igual como 'endpoint'
+$endpoint  = isset($_POST['endpoint']) ? trim($_POST['endpoint']) : '';
+// usuario/password: soporta 'password' o 'contrasena'
+$usuario   = isset($_POST['usuario']) ? trim($_POST['usuario']) : '';
+$password  = '';
+if (isset($_POST['password'])) {
+    $password = trim($_POST['password']);
+} elseif (isset($_POST['contrasena'])) {
+    $password = trim($_POST['contrasena']);
+}
+$delay     = isset($_POST['delay']) ? intval($_POST['delay']) : 0;
+$context   = isset($_POST['context']) ? trim($_POST['context']) : '32';
+
+// Usecase validado (WIFIACTIVATE/WIFIDEACTIVATE)
+$usecase   = isset($_POST['usecase']) ? trim($_POST['usecase']) : 'WIFIACTIVATE';
+$allowed   = array('WIFIACTIVATE','WIFIDEACTIVATE');
+if (!in_array($usecase, $allowed)) $usecase = 'WIFIACTIVATE';
+
+if (empty($endpoint) || empty($usuario) || empty($password) || !isset($_FILES['archivo'])) {
+    echo "<span class='err'>".ts()."Parámetros incompletos</span>";
+    echo "</body></html>";
+    exit;
 }
 
-function enviarMensaje($mensaje) {
-    $mensaje = str_replace(["\n", "\r", "'"], ['\\n', '', "\\'"], $mensaje);
-    $mensaje = htmlspecialchars($mensaje, ENT_QUOTES, 'UTF-8');
-    echo "<script>"
-         . "if(parent && parent.actualizarConsola) parent.actualizarConsola('$mensaje');"
-         . "</script>\n";
-    ob_flush();
-    flush();
+// ====== Carga archivo ======
+$tmpName = $_FILES['archivo']['tmp_name'];
+if (!is_uploaded_file($tmpName)) {
+    echo "<span class='err'>".ts()."No se recibió archivo válido.</span>";
+    echo "</body></html>";
+    exit;
 }
 
-function actualizarProgreso($progreso, $enviados, $total) {
-    echo "<script>"
-         . "if(parent && parent.actualizarBarraEnvio) parent.actualizarBarraEnvio($progreso);"
-         . "if(parent && parent.actualizarContadores) parent.actualizarContadores($enviados, $total);"
-         . "</script>\n";
-    ob_flush();
-    flush();
-}
-
-function generarXMLNI($user, $pass, $numero, $imsi) {
-    $orderId = date('YmdHis') . '-' . uniqid();
-    return '<S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
-  <S:Header>
-    <ns3:Context xmlns:ns2="http://www.w3.org/2005/08/addressing" xmlns:ns3="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns4="http://schemas.ericsson.com/async/">' . $orderId . '</ns3:Context>
-    <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">
-      <wsse:UsernameToken>
-        <wsse:Username>' . htmlspecialchars($user, ENT_QUOTES) . '</wsse:Username>
-        <wsse:Password>' . htmlspecialchars($pass, ENT_QUOTES) . '</wsse:Password>
-      </wsse:UsernameToken>
-    </wsse:Security>
-  </S:Header>
-  <S:Body>
-    <ns3:Set xmlns:ns2="http://www.w3.org/2005/08/addressing" xmlns:ns3="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns4="http://schemas.ericsson.com/async/">
-      <ns3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidNI/</ns3:MOType>
-      <ns3:MOId>
-        <amx:OrderId xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidNI/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/">' . $orderId . '</amx:OrderId>
-        <amx:msisdn xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidNI/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/">' . $numero . '</amx:msisdn>
-        <amx:imsi xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidNI/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/">' . $imsi . '</amx:imsi>
-      </ns3:MOId>
-      <ns3:MOAttributes>
-        <amx:SetPrepaidMobile xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidNI/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/" OrderId="' . $orderId . '" imsi="' . $imsi . '" msisdn="' . $numero . '">
-          <amx:Usecase>WIFIACTIVATE</amx:Usecase>
-          <amx:msisdn>' . $numero . '</amx:msisdn>
-          <amx:imsi>' . $imsi . '</amx:imsi>
-        </amx:SetPrepaidMobile>
-      </ns3:MOAttributes>
-    </ns3:Set>
-  </S:Body>
-</S:Envelope>';
-}
-
-function enviarXML($url, $xml) {
-    $ch = curl_init($url);
-    curl_setopt($ch, CURLOPT_HTTPHEADER, array(
-        "Content-Type: text/xml; charset=ISO-8859-1",
-        "Content-Length: " . strlen($xml)
-    ));
-    curl_setopt($ch, CURLOPT_POST, true);
-    curl_setopt($ch, CURLOPT_POSTFIELDS, $xml);
-    curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-    curl_setopt($ch, CURLOPT_TIMEOUT, 30);
-
-    $response = curl_exec($ch);
-    if (curl_errno($ch)) {
-        $response = "❌ cURL Error: " . curl_error($ch);
+// Contar registros (rápido)
+$total = 0;
+$fhCount = fopen($tmpName, 'r');
+if ($fhCount) {
+    $hasHeader = false;
+    $peek = fgetcsv($fhCount);
+    if ($peek && (in_array('numero', $peek) || in_array('msisdn', $peek) || in_array('imsi', $peek))) {
+        $hasHeader = true;
     }
-    curl_close($ch);
-    return $response;
+    if ($hasHeader) {
+        while (($row = fgetcsv($fhCount)) !== false) { $total++; }
+    } else {
+        $total = 1;
+        while (($row = fgetcsv($fhCount)) !== false) { $total++; }
+    }
+    fclose($fhCount);
+}
+write_estado($ESTADO_JSON, array('en_progreso'=>true,'total'=>$total,'procesados'=>0));
+
+// ====== Reabrir para procesamiento ======
+$fh = fopen($tmpName, 'r');
+if (!$fh) {
+    echo "<span class='err'>".ts()."No se pudo abrir el archivo para lectura.</span>";
+    echo "</body></html>";
+    exit;
 }
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $usuario    = isset($_POST['usuario']) ? trim($_POST['usuario']) : '';
-    $contrasena = isset($_POST['contrasena']) ? trim($_POST['contrasena']) : '';
-    $pais       = 'Nicaragua'; // Fijo para Nicaragua
-    $delay      = isset($_POST['delay']) ? intval($_POST['delay']) : 3000;
-    $endpoint   = isset($_POST['endpoint']) ? trim($_POST['endpoint']) : '';
-    
-    if (!is_dir('logs')) mkdir('logs', 0755, true);
-    $logFile = 'logs/log_' . date('Ymd_His') . '.txt';
-    $log = fopen($logFile, 'w');
+$headers = array();
+$first   = fgetcsv($fh);
+if ($first !== false) {
+    if (in_array('numero', $first) || in_array('msisdn', $first) || in_array('imsi', $first)) {
+        $headers = $first; // tiene cabecera
+    } else {
+        process_row($first, $headers, $endpoint, $usuario, $password, $context, $usecase, $delay, $ESTADO_JSON, $PAUSAR_FLAG, $DETENER_FLAG, $total, 0);
+    }
+}
+$procesados = empty($headers) ? 1 : 0;
 
-    $total = 0; $enviados = 0; $omitidos = 0; $errores = 0;
+$idxNumero = -1; $idxMsisdn = -1; $idxImsi = -1;
+if (!empty($headers)) {
+    for ($i=0; $i<count($headers); $i++) {
+        $h = strtolower(trim($headers[$i]));
+        if ($h === 'numero') { $idxNumero = $i; }
+        if ($h === 'msisdn') { $idxMsisdn = $i; }
+        if ($h === 'imsi')   { $idxImsi   = $i; }
+    }
+}
 
-    if (isset($_FILES['archivo']) && $_FILES['archivo']['error'] === 0) {
-        $archivo = $_FILES['archivo']['tmp_name'];
-        $datos = array_map('str_getcsv', file($archivo));
+// Bucle
+while (($row = fgetcsv($fh)) !== false) {
+    $procesados++;
+    process_row($row, $headers, $endpoint, $usuario, $password, $context, $usecase, $delay, $ESTADO_JSON, $PAUSAR_FLAG, $DETENER_FLAG, $total, $procesados, $idxNumero, $idxMsisdn, $idxImsi);
+}
+fclose($fh);
 
-        if (count($datos) === 0) {
-            enviarMensaje('❌ El archivo está vacío o no tiene el formato correcto');
-            fclose($log);
+// Finaliza
+write_estado($ESTADO_JSON, array('en_progreso'=>false,'total'=>$total,'procesados'=>$total));
+echo ts()."✅ Proceso finalizado. Total procesados: ".$total."<br/>";
+echo "</body></html>";
+exit;
+
+
+// ============== Funciones ==============
+
+function process_row($row, $headers, $endpoint, $usuario, $password, $context, $usecase, $delay, $ESTADO_JSON, $PAUSAR_FLAG, $DETENER_FLAG, $total, $procesados, $idxNumero=-1, $idxMsisdn=-1, $idxImsi=-1)
+{
+    if (file_exists($DETENER_FLAG)) {
+        print_log(ts()."⏹ Solicitud de detener recibida. Abortando…");
+        write_estado($ESTADO_JSON, array('en_progreso'=>false,'total'=>$total,'procesados'=>$procesados-1));
+        exit;
+    }
+    while (file_exists($PAUSAR_FLAG)) {
+        print_log(ts()."⏸ En pausa…");
+        usleep(400000);
+        if (file_exists($DETENER_FLAG)) {
+            print_log(ts()."⏹ Detenido durante pausa. Abortando…");
+            write_estado($ESTADO_JSON, array('en_progreso'=>false,'total'=>$total,'procesados'=>$procesados-1));
             exit;
         }
-
-        // Verificar si la primera fila es encabezado (no numérica)
-        if (!is_numeric($datos[0][0])) {
-            array_shift($datos);
-            enviarMensaje('ℹ️ Se detectó encabezado en el archivo, se omitirá la primera línea');
-            fwrite($log, timestamp() . " Se omitió encabezado del archivo\n");
-        }
-
-        @unlink("detener.txt");
-        @unlink("pausar.txt");
-
-        enviarMensaje('🔄 Inicio: ' . date('Y-m-d H:i:s'));
-        enviarMensaje('🌍 País: ' . $pais);
-        enviarMensaje('📍 Endpoint: ' . $endpoint);
-        enviarMensaje('👤 Usuario: ' . $usuario);
-        enviarMensaje('🕒 Delay: ' . $delay . ' ms');
-        enviarMensaje('');
-
-        fwrite($log, timestamp() . " Inicio del envío\n");
-        fwrite($log, "País: $pais\nEndpoint: $endpoint\nUsuario: $usuario\nDelay: {$delay} ms\n\n");
-
-        $numRegistros = count($datos);
-        actualizarProgreso(0, 0, $numRegistros);
-
-        for ($i = 0; $i < $numRegistros; $i++) {
-            if (file_exists("detener.txt")) {
-                enviarMensaje('🛑 Envío detenido por el usuario');
-                fwrite($log, timestamp() . " Proceso detenido manualmente\n");
-                break;
-            }
-            
-            while (file_exists("pausar.txt")) {
-                enviarMensaje('⏸ Envío pausado...');
-                sleep(1);
-            }
-
-            $fila = $datos[$i];
-            $total++;
-
-            // Validar que la fila tenga al menos 2 columnas
-            if (count($fila) < 2) {
-                enviarMensaje("⚠️ [$i] Saltado: formato incorrecto (se esperaba número,imsi)");
-                fwrite($log, timestamp() . " [$i] Saltado: formato incorrecto\n");
-                $omitidos++;
-                continue;
-            }
-
-            $numero = trim($fila[0]);
-            $imsi = trim($fila[1]);
-
-            if ($numero === '' || $imsi === '') {
-                enviarMensaje("⚠️ [$i] Saltado: número o IMSI vacío");
-                fwrite($log, timestamp() . " [$i] Saltado: número o IMSI vacío\n");
-                $omitidos++;
-                continue;
-            }
-
-            $xml = generarXMLNI($usuario, $contrasena, $numero, $imsi);
-            fwrite($log, timestamp() . " [$i] XML generado:\n" . $xml . "\n\n");
-
-            enviarMensaje('➡️ [' . $i . '] Enviando número: msisdn=' . $numero . ', imsi='.$imsi . ' - ' . timestamp());
-            $inicio = microtime(true);
-            $respuesta = enviarXML($endpoint, $xml);
-            $duracion = round(microtime(true) - $inicio, 2);
-
-            if (strpos($respuesta, 'Fault') !== false || strpos($respuesta, 'error') !== false) {
-                $errores++;
-                enviarMensaje('❌ [' . $i . '] Error en respuesta - ' . timestamp());
-                fwrite($log, timestamp() . " [$i] Error en respuesta\n$respuesta\n\n");
-            } else {
-                $enviados++;
-                enviarMensaje('✅ [' . $i . '] Envío exitoso - Duración: ' . $duracion . 's - ' . timestamp());
-                fwrite($log, timestamp() . " [$i] Envío exitoso - Duración: {$duracion}s\n\n");
-            }
-
-            fwrite($log, "----------------------------------------\n\n");
-
-            $progreso = round((($i+1) / $numRegistros) * 100);
-            actualizarProgreso($progreso, $enviados, $numRegistros);
-
-            usleep($delay * 1000);
-        }
-
-        enviarMensaje("\n🎯 Resumen:");
-        enviarMensaje("📄 Total registros: " . $total);
-        enviarMensaje("📤 Enviados OK: " . $enviados);
-        enviarMensaje("⚠️ Omitidos: " . $omitidos);
-        enviarMensaje("❌ Errores: " . $errores);
-        enviarMensaje("🕓 Fin: " . date('Y-m-d H:i:s'));
-        enviarMensaje('📁 <a href="' . $logFile . '" target="_blank">Descargar log completo</a>');
-
-        fwrite($log, timestamp() . " Resumen del proceso:\n");
-        fwrite($log, "Total registros: $total\n");
-        fwrite($log, "Enviados exitosos: $enviados\n");
-        fwrite($log, "Registros omitidos: $omitidos\n");
-        fwrite($log, "Errores detectados: $errores\n");
-        fwrite($log, timestamp() . " Proceso finalizado\n");
-        fclose($log);
-
-        echo "<script>"
-           . "if(parent && parent.finalizarBarra) parent.finalizarBarra();"
-           . "if(parent && parent.actualizarLogFileName) parent.actualizarLogFileName('$logFile');"
-           . "</script>";
-    } else {
-        enviarMensaje('❌ Error al subir el archivo');
-        echo "<script>if(parent && parent.showToast) parent.showToast('Error al subir el archivo', 'error');</script>";
     }
+
+    $msisdn = ''; $imsi = '';
+    if (!empty($headers)) {
+        if ($idxNumero >=0 && isset($row[$idxNumero]) && $row[$idxNumero] !== '') $msisdn = trim($row[$idxNumero]);
+        if ($msisdn === '' && $idxMsisdn >=0 && isset($row[$idxMsisdn]) && $row[$idxMsisdn] !== '') $msisdn = trim($row[$idxMsisdn]);
+        if ($idxImsi >=0 && isset($row[$idxImsi]) && $row[$idxImsi] !== '') $imsi = trim($row[$idxImsi]);
+    } else {
+        if (isset($row[0])) $msisdn = trim($row[0]);
+        if (isset($row[1])) $imsi   = trim($row[1]);
+    }
+
+    if ($msisdn === '') {
+        print_log("<span class='err'>".ts()."Fila inválida (sin msisdn/numero)</span>");
+        write_estado($ESTADO_JSON, array('en_progreso'=>true,'total'=>$total,'procesados'=>$procesados));
+        return;
+    }
+
+    $messageId = date('YmdHis').'-'.mt_rand(100,999);
+    $orderId   = $context;
+
+    $xml = build_xml($msisdn, $imsi, $usecase, $orderId, $usuario, $password, $messageId, $context);
+
+    $ok = send_xml($endpoint, $xml, $http_code, $resp);
+
+    print_log(ts()."Enviando MSISDN=".$msisdn." IMSI=".$imsi." Usecase=".$usecase." → HTTP ".$http_code);
+    if ($resp !== '') {
+        $short = mb_substr(strip_tags($resp), 0, 300, 'UTF-8');
+        print_log(ts()."Resp: ".htmlspecialchars($short, ENT_QUOTES, 'UTF-8').(strlen($resp)>300?'…':''));
+    }
+
+    write_estado($ESTADO_JSON, array('en_progreso'=>true,'total'=>$total,'procesados'=>$procesados));
+
+    if ($delay > 0) usleep($delay * 1000);
 }
 
-ob_flush();
-flush();
-exit;
-?>
+function build_xml($msisdn, $imsi, $usecase, $orderId, $username, $password, $messageId, $context)
+{
+    $msisdn    = htmlspecialchars($msisdn, ENT_QUOTES, 'UTF-8');
+    $imsi      = htmlspecialchars($imsi, ENT_QUOTES, 'UTF-8');
+    $usecase   = htmlspecialchars($usecase, ENT_QUOTES, 'UTF-8');
+    $orderId   = htmlspecialchars($orderId, ENT_QUOTES, 'UTF-8');
+    $username  = htmlspecialchars($username, ENT_QUOTES, 'UTF-8');
+    $password  = htmlspecialchars($password, ENT_QUOTES, 'UTF-8');
+    $messageId = htmlspecialchars($messageId, ENT_QUOTES, 'UTF-8');
+    $context   = htmlspecialchars($context, ENT_QUOTES, 'UTF-8');
+
+    $imsiAttr = $imsi !== '' ? ' imsi="'.$imsi.'"' : '';
+    $imsiTag  = $imsi !== '' ? '<amx:imsi>'.$imsi.'</amx:imsi>' : '';
+
+    $xml =
+'<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/">
+  <soapenv:Header>
+    <add:Security>
+      <add:UsernameToken>
+        <add:Username>'.$username.'</add:Username>
+        <add:Password>'.$password.'</add:Password>
+      </add:UsernameToken>
+    </add:Security>
+    <add:MessageID>'.$messageId.'</add:MessageID>
+    <cai3:Context>'.$context.'</cai3:Context>
+  </soapenv:Header>
+  <soapenv:Body>
+    <cai3:Set>
+      <cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType>
+      <cai3:MOId>
+        <cai3:OrderId>'.$orderId.'</cai3:OrderId>
+        <amx:msisdn>'.$msisdn.'</amx:msisdn>'.
+        ($imsi !== '' ? "\n        <amx:imsi>".$imsi.'</amx:imsi>' : '').
+'      </cai3:MOId>
+      <cai3:MOAttributes>
+        <amx:SetPrepaidMobile'.$imsiAttr.' msisdn="'.$msisdn.'">
+          <amx:Usecase>'.$usecase.'</amx:Usecase>
+          <amx:msisdn>'.$msisdn.'</amx:msisdn>'.
+          ($imsiTag !== '' ? "\n          ".$imsiTag : '').
+'
+        </amx:SetPrepaidMobile>
+      </cai3:MOAttributes>
+    </cai3:Set>
+  </soapenv:Body>
+</soapenv:Envelope>';
+
+    return $xml;
+}
+
+function send_xml($endpoint, $xml, &$http_code, &$resp)
+{
+    $ch = curl_init($endpoint);
+    $headers = array(
+        'Content-Type: text/xml; charset=utf-8',
+        'Accept: text/xml'
+        // 'SOAPAction: "SetPrepaidMobile"' // si el backend lo requiere, descomenta y ajusta
+    );
+    curl_setopt($ch, CURLOPT_POST, true);
+    curl_setopt($ch, CURLOPT_POSTFIELDS, $xml);
+    curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
+    curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+    curl_setopt($ch, CURLOPT_TIMEOUT, 60);
+    curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+    curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
+
+    $resp = curl_exec($ch);
+    if ($resp === false) {
+        $http_code = 0;
+        $resp = 'cURL error: '.curl_error($ch);
+        curl_close($ch);
+        return false;
+    }
+    $http_code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    curl_close($ch);
+    return ($http_code >= 200 && $http_code < 300);
+}

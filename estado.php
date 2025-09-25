@@ -1,15 +1,19 @@
 <?php
-$accion = isset($_GET['accion']) ? $_GET['accion'] : '';
+// estado.php — Devuelve JSON con progreso
+// Compatible PHP 5.4.31
 
-switch ($accion) {
-    case 'pausar':
-        file_put_contents("pausar.txt", "1");
-        break;
-    case 'reanudar':
-        if (file_exists("pausar.txt")) unlink("pausar.txt");
-        break;
-    case 'detener':
-        file_put_contents("detener.txt", "1");
-        break;
+header('Content-Type: application/json; charset=UTF-8');
+$estadoFile = __DIR__ . '/data/estado.json';
+
+if (!file_exists($estadoFile)) {
+    echo json_encode(array('en_progreso'=>false,'total'=>0,'procesados'=>0));
+    exit;
 }
-?>
+
+$raw = @file_get_contents($estadoFile);
+if ($raw === false) {
+    echo json_encode(array('en_progreso'=>false,'total'=>0,'procesados'=>0));
+    exit;
+}
+
+echo $raw;
