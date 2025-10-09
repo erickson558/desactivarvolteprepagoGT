@@ -37,43 +37,39 @@ function actualizarProgreso($progreso, $enviados, $total) {
 }
 
 // Función para generar XML
-function generarXML($user, $pass, $numero) {
-    return '<?xml version="1.0" encoding="ISO-8859-1"?>
+function generarXML($user, $pass, $mac, $serviceid, $pais) {
+    return '<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
-                  xmlns:add="http://www.w3.org/2005/08/addressing"
-                  xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT_HW_vUDB/"
-                  xmlns:asy="http://schemas.ericsson.com/async/"
+                  xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/"
                   xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/">
   <soapenv:Header>
-    <add:Security>
-      <add:UsernameToken>
-        <add:Username>' . htmlspecialchars($user, ENT_QUOTES) . '</add:Username>
-        <add:Password>' . htmlspecialchars($pass, ENT_QUOTES) . '</add:Password>
-      </add:UsernameToken>
-    </add:Security>
-    <cai3:Context>' . htmlspecialchars($numero, ENT_QUOTES) . '</cai3:Context>
+    <soapenv:Security>
+      <soapenv:UsernameToken>
+        <soapenv:Username>' . htmlspecialchars($user, ENT_QUOTES) . '</soapenv:Username>
+        <soapenv:Password>' . htmlspecialchars($pass, ENT_QUOTES) . '</soapenv:Password>
+      </soapenv:UsernameToken>
+    </soapenv:Security>
   </soapenv:Header>
   <soapenv:Body>
-    <cai3:Set>
-      <cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT_HW_vUDB/</cai3:MOType>
+    <cai3:Delete>
+      <cai3:MOType>HFCInternet@http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/</cai3:MOType>
       <cai3:MOId>
-        <cai3:OrderId>' . $numero . '</cai3:OrderId>
-        <amx:msisdn>' . $numero . '</amx:msisdn>
+        <amx:OrderId>' . $mac . '</amx:OrderId>
+        <amx:Country>' . $pais . '</amx:Country>
       </cai3:MOId>
       <cai3:MOAttributes>
-        <amx:SetPrepaidMobile msisdn="' . $numero . '">
-          <amx:Usecase>CREATE_FNR_3</amx:Usecase>
-          <amx:msisdn>' . $numero . '</amx:msisdn>
-          <amx:WFC/>
-        </amx:SetPrepaidMobile>
+        <amx:DeleteHFCInternet Country="' . $pais . '" OrderId="' . $mac . '">
+          <amx:serviceID>' . $serviceid . '</amx:serviceID>
+          <amx:serviceType>Internet</amx:serviceType>
+        </amx:DeleteHFCInternet>
       </cai3:MOAttributes>
-    </cai3:Set>
+    </cai3:Delete>
   </soapenv:Body>
 </soapenv:Envelope>';
 }
 
 // Función para enviar solicitud SOAP
-function enviarXML($url, $xml) {
+function enviarSOAP($url, $xml) {
     $ch = curl_init($url);
     curl_setopt($ch, CURLOPT_HTTPHEADER, array(
         "Content-Type: text/xml; charset=ISO-8859-1",
@@ -96,51 +92,40 @@ function enviarXML($url, $xml) {
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $usuario    = isset($_POST['usuario']) ? trim($_POST['usuario']) : '';
     $contrasena = isset($_POST['contrasena']) ? trim($_POST['contrasena']) : '';
-    $pais       = isset($_POST['pais']) ? trim($_POST['pais']) : 'Guatemala';
-    
-    // Validación del delay con valores predefinidos
-    $delay = isset($_POST['delay']) ? intval($_POST['delay']) : 3000;
-    $allowed_delays = array(1000, 2000, 3000, 5000);
-    if (!in_array($delay, $allowed_delays, true)) {
-        $delay = 3000; // Valor por defecto si no es válido
-    }
-    
-    $endpoint   = isset($_POST['endpoint']) ? trim($_POST['endpoint']) : '';
+    $pais       = isset($_POST['pais']) ? trim($_POST['pais']) : 'El Salvador';
+    $delay      = isset($_POST['delay']) ? intval($_POST['delay']) : 1000;
+    $endpoint   = (isset($_POST['endpoint_select']) && $_POST['endpoint_select'] !== 'otro')
+                  ? trim($_POST['endpoint_select'])
+                  : trim($_POST['endpoint']);
 
+    // Crear directorio de logs si no existe
     if (!is_dir('logs')) mkdir('logs', 0755, true);
     $logFile = 'logs/log_' . date('Ymd_His') . '.txt';
     $log = fopen($logFile, 'w');
 
+    // Inicializar contadores
     $total = 0; $enviados = 0; $omitidos = 0; $errores = 0;
 
     if (isset($_FILES['archivo']) && $_FILES['archivo']['error'] === 0) {
         $archivo = $_FILES['archivo']['tmp_name'];
         $datos = array_map('str_getcsv', file($archivo));
-        $primeraFila = array_map('trim', $datos[0]);
+        $primera = array_map('trim', array_shift($datos));
 
-        if (count($primeraFila) === 1 && is_numeric($primeraFila[0])) {
-            $sinEncabezado = true;
-            $indice_numero = 0;
+        // Determinar índices de ServiceID y MacAddress
+        if (strtolower($primera[0]) == 'serviceid' || strtolower($primera[1]) == 'macaddress') {
+            $index_serviceid = array_search('serviceid', array_map('strtolower', $primera));
+            $index_mac = array_search('macaddress', array_map('strtolower', $primera));
         } else {
-            $encabezado = array_map('strtolower', $primeraFila);
-            $indice_numero = false;
-            foreach ($encabezado as $i => $col) {
-                if (in_array($col, ['numero', 'macaddress', 'msisdn'])) {
-                    $indice_numero = $i;
-                    break;
-                }
-            }
-            if ($indice_numero === false) {
-                enviarMensaje('❌ No se encontró ninguna columna válida (numero, macaddress o msisdn).');
-                fclose($log);
-                exit;
-            }
-            array_shift($datos);
+            $datos = array_merge(array($primera), $datos);
+            $index_serviceid = 0;
+            $index_mac = 1;
         }
 
+        // Limpieza inicial de estados
         @unlink("detener.txt");
         @unlink("pausar.txt");
 
+        // Enviar encabezados iniciales
         enviarMensaje('🔄 Inicio: ' . date('Y-m-d H:i:s'));
         enviarMensaje('🌍 País: ' . $pais);
         enviarMensaje('📍 Endpoint: ' . $endpoint);
@@ -154,7 +139,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $numRegistros = count($datos);
         actualizarProgreso(0, 0, $numRegistros);
 
+        // Procesar cada registro
         for ($i = 0; $i < $numRegistros; $i++) {
+            // Control de pausa/detención
             if (file_exists("detener.txt")) {
                 enviarMensaje('🛑 Envío detenido por el usuario');
                 fwrite($log, timestamp() . " Proceso detenido manualmente\n");
@@ -168,30 +155,35 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $fila = $datos[$i];
             $total++;
 
-            if (!isset($fila[$indice_numero])) {
-                enviarMensaje("⚠️ [$i] Saltado: número no definido");
-                fwrite($log, timestamp() . " [$i] Saltado: número no definido\n");
+            // Validar datos
+            if (!isset($fila[$index_serviceid]) || !isset($fila[$index_mac])) {
                 $omitidos++;
                 continue;
             }
 
-            $numero = trim($fila[$indice_numero]);
-            if ($numero === '') {
-                enviarMensaje("⚠️ [$i] Saltado: número vacío");
-                fwrite($log, timestamp() . " [$i] Saltado: número vacío\n");
+            $serviceid = trim($fila[$index_serviceid]);
+            $mac = trim($fila[$index_mac]);
+
+            if ($serviceid === '') {
+                enviarMensaje('⚠️ [' . $i . '] Saltado: ServiceID vacío');
+                fwrite($log, timestamp() . " [$i] Saltado: ServiceID vacío\n");
                 $omitidos++;
                 continue;
             }
 
-            $xml = generarXML($usuario, $contrasena, $numero);
+            // Generar XML y registrarlo en el log
+            $xml = generarXML($usuario, $contrasena, $mac, $serviceid, $pais);
             fwrite($log, timestamp() . " [$i] XML generado:\n" . $xml . "\n\n");
 
-            enviarMensaje('➡️ [' . $i . '] Enviando número: msisdn=' . $numero . ' - ' . timestamp());
+            // Enviar el mensaje al frontend
+            enviarMensaje('➡️ [' . $i . '] Enviando: ' . $serviceid . ' | OrderId=' . $mac . ' - ' . timestamp());
 
+            // Enviar SOAP
             $inicio = microtime(true);
-            $respuesta = enviarXML($endpoint, $xml);
+            $respuesta = enviarSOAP($endpoint, $xml);
             $duracion = round(microtime(true) - $inicio, 2);
 
+            // Registrar en log resultado
             if (strpos($respuesta, 'Fault') !== false || strpos($respuesta, 'error') !== false) {
                 $errores++;
                 enviarMensaje('❌ [' . $i . '] Error en respuesta - ' . timestamp());
@@ -204,12 +196,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             fwrite($log, "----------------------------------------\n\n");
 
+            // Actualizar progreso
             $progreso = round((($i+1) / $numRegistros) * 100);
             actualizarProgreso($progreso, $enviados, $numRegistros);
 
+            // Pausa entre registros
             usleep($delay * 1000);
         }
 
+        // Resumen final
         enviarMensaje("\n🎯 Resumen:");
         enviarMensaje("📄 Total registros: " . $total);
         enviarMensaje("📤 Enviados OK: " . $enviados);
@@ -236,6 +231,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
+// Asegurar que todo el contenido se envíe
 ob_flush();
 flush();
 exit;

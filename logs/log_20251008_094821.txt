@@ -1,0 +1,54 @@
+[2025-10-08 09:48:21.285] Inicio
+[2025-10-08 09:48:21.286] [1] msisdn=502XXXX, imsi=XXXXX, usecase=WIFIACTIVATE
+[2025-10-08 09:48:21.286] [1] XML (WIFIACTIVATE):
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/"><soapenv:Header><add:Security><add:UsernameToken><add:Username>EmaCmdGT</add:Username><add:Password>EmaCmdGT@1</add:Password></add:UsernameToken></add:Security><add:MessageID>50247653962704012088959232</add:MessageID><cai3:Context>50247653962704012088959232</cai3:Context></soapenv:Header><soapenv:Body><cai3:Set><cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType><cai3:MOId><cai3:OrderId>50247653962704012088959232</cai3:OrderId><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></cai3:MOId><cai3:MOAttributes><amx:SetPrepaidMobile imsi="XXXXX" msisdn="502XXXX"><amx:Usecase>WIFIACTIVATE</amx:Usecase><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></amx:SetPrepaidMobile></cai3:MOAttributes></cai3:Set></soapenv:Body></soapenv:Envelope>
+
+[2025-10-08 09:48:21.317] [1] OK (WIFIACTIVATE) msisdn=502XXXX, imsi=XXXXX, dur=0.03s
+HTTP 200
+HTTP/1.1 100 Continue
+
+HTTP/1.1 200 OK
+Content-Type: text/xml;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Frame-Options: DENY
+Set-Cookie: JSESSIONID=93w7l5w7ijvs17mqxqptfo0j7;Path=/CAI3G1.2
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+
+<?xml version='1.0' encoding='UTF-8'?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"><S:Body><ns3:AsyncAck xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/async/" xmlns:ns4="http://www.w3.org/2005/08/addressing"><ackCode>0</ackCode><ackMessage>The request was queued successfully</ackMessage></ns3:AsyncAck></S:Body></S:Envelope>
+
+[2025-10-08 09:48:23.317] [2] msisdn=502XXXX, imsi=XXXXX, usecase=WIFIACTIVATE
+[2025-10-08 09:48:23.317] [2] XML (WIFIACTIVATE):
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/"><soapenv:Header><add:Security><add:UsernameToken><add:Username>EmaCmdGT</add:Username><add:Password>EmaCmdGT@1</add:Password></add:UsernameToken></add:Security><add:MessageID>50247233953704012052454462</add:MessageID><cai3:Context>50247233953704012052454462</cai3:Context></soapenv:Header><soapenv:Body><cai3:Set><cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType><cai3:MOId><cai3:OrderId>50247233953704012052454462</cai3:OrderId><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></cai3:MOId><cai3:MOAttributes><amx:SetPrepaidMobile imsi="XXXXX" msisdn="502XXXX"><amx:Usecase>WIFIACTIVATE</amx:Usecase><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></amx:SetPrepaidMobile></cai3:MOAttributes></cai3:Set></soapenv:Body></soapenv:Envelope>
+
+[2025-10-08 09:48:23.344] [2] OK (WIFIACTIVATE) msisdn=502XXXX, imsi=XXXXX, dur=0.03s
+HTTP 200
+HTTP/1.1 100 Continue
+
+HTTP/1.1 200 OK
+Content-Type: text/xml;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Frame-Options: DENY
+Set-Cookie: JSESSIONID=1mbfklwawnfs81c5rnwljkg1lo;Path=/CAI3G1.2
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+
+<?xml version='1.0' encoding='UTF-8'?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"><S:Body><ns3:AsyncAck xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/async/" xmlns:ns4="http://www.w3.org/2005/08/addressing"><ackCode>0</ackCode><ackMessage>The request was queued successfully</ackMessage></ns3:AsyncAck></S:Body></S:Envelope>
+
+[2025-10-08 09:48:25.346] Pausado
+[2025-10-08 09:48:26.346] Pausado
+[2025-10-08 09:48:27.347] Pausado
+[2025-10-08 09:48:28.348] Pausado
+[2025-10-08 09:48:29.350] Pausado
+[2025-10-08 09:48:30.350] Pausado
+[2025-10-08 09:48:31.351] Pausado
+[2025-10-08 09:48:32.353] Pausado
+[2025-10-08 09:48:33.354] Pausado
+[2025-10-08 09:48:34.356] Pausado
+[2025-10-08 09:48:35.357] Pausado
+[2025-10-08 09:48:36.358] Pausado
+[2025-10-08 09:48:37.358] Pausado
+[2025-10-08 09:48:38.363] Pausado
+[2025-10-08 09:48:39.365] Pausado

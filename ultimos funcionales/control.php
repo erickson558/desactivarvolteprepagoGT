@@ -53,14 +53,6 @@ switch ($accion) {
         }
         break;
         
-    case 'limpiar':
-        if (limpiarEstados()) {
-            echo '🟢 Estados limpiados correctamente';
-        } else {
-            echo '❌ Error al limpiar estados';
-        }
-        break;
-        
     case 'estado':
         if (file_exists('detener.txt')) {
             echo 'detenido';

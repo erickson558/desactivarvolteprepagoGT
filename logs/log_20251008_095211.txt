@@ -1,0 +1,116 @@
+[2025-10-08 09:52:11.552] Inicio
+[1] msisdn=50247653962 / imsi=704012088959232 → WIFIACTIVATE [2025-10-08 09:52:11.552]
+XML (WIFIACTIVATE):
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/"><soapenv:Header><add:Security><add:UsernameToken><add:Username>EmaCmdGT</add:Username><add:Password>EmaCmdGT@1</add:Password></add:UsernameToken></add:Security><add:MessageID>50247653962704012088959232</add:MessageID><cai3:Context>50247653962704012088959232</cai3:Context></soapenv:Header><soapenv:Body><cai3:Set><cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType><cai3:MOId><cai3:OrderId>50247653962704012088959232</cai3:OrderId><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></cai3:MOId><cai3:MOAttributes><amx:SetPrepaidMobile imsi="XXXXX" msisdn="502XXXX"><amx:Usecase>WIFIACTIVATE</amx:Usecase><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></amx:SetPrepaidMobile></cai3:MOAttributes></cai3:Set></soapenv:Body></soapenv:Envelope>
+
+[1] OK (WIFIACTIVATE) msisdn=50247653962 / imsi=704012088959232 — 0.05s [2025-10-08 09:52:11.552]
+HTTP 200
+HTTP/1.1 100 Continue
+
+HTTP/1.1 200 OK
+Content-Type: text/xml;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Frame-Options: DENY
+Set-Cookie: JSESSIONID=f25z464d4iin1t41h1vqgiwoq;Path=/CAI3G1.2
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+
+<?xml version='1.0' encoding='UTF-8'?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"><S:Body><ns3:AsyncAck xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/async/" xmlns:ns4="http://www.w3.org/2005/08/addressing"><ackCode>0</ackCode><ackMessage>The request was queued successfully</ackMessage></ns3:AsyncAck></S:Body></S:Envelope>
+
+[2] msisdn=50247233953 / imsi=704012052454462 → WIFIACTIVATE [2025-10-08 09:52:13.622]
+XML (WIFIACTIVATE):
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/"><soapenv:Header><add:Security><add:UsernameToken><add:Username>EmaCmdGT</add:Username><add:Password>EmaCmdGT@1</add:Password></add:UsernameToken></add:Security><add:MessageID>50247233953704012052454462</add:MessageID><cai3:Context>50247233953704012052454462</cai3:Context></soapenv:Header><soapenv:Body><cai3:Set><cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType><cai3:MOId><cai3:OrderId>50247233953704012052454462</cai3:OrderId><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></cai3:MOId><cai3:MOAttributes><amx:SetPrepaidMobile imsi="XXXXX" msisdn="502XXXX"><amx:Usecase>WIFIACTIVATE</amx:Usecase><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></amx:SetPrepaidMobile></cai3:MOAttributes></cai3:Set></soapenv:Body></soapenv:Envelope>
+
+[2] OK (WIFIACTIVATE) msisdn=50247233953 / imsi=704012052454462 — 0.05s [2025-10-08 09:52:13.622]
+HTTP 200
+HTTP/1.1 100 Continue
+
+HTTP/1.1 200 OK
+Content-Type: text/xml;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Frame-Options: DENY
+Set-Cookie: JSESSIONID=1alonfprm9wz71jpon7j504ln0;Path=/CAI3G1.2
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+
+<?xml version='1.0' encoding='UTF-8'?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"><S:Body><ns3:AsyncAck xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/async/" xmlns:ns4="http://www.w3.org/2005/08/addressing"><ackCode>0</ackCode><ackMessage>The request was queued successfully</ackMessage></ns3:AsyncAck></S:Body></S:Envelope>
+
+[3] msisdn=50258422202 / imsi=704012086846130 → WIFIACTIVATE [2025-10-08 09:52:15.670]
+XML (WIFIACTIVATE):
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/"><soapenv:Header><add:Security><add:UsernameToken><add:Username>EmaCmdGT</add:Username><add:Password>EmaCmdGT@1</add:Password></add:UsernameToken></add:Security><add:MessageID>50258422202704012086846130</add:MessageID><cai3:Context>50258422202704012086846130</cai3:Context></soapenv:Header><soapenv:Body><cai3:Set><cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType><cai3:MOId><cai3:OrderId>50258422202704012086846130</cai3:OrderId><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></cai3:MOId><cai3:MOAttributes><amx:SetPrepaidMobile imsi="XXXXX" msisdn="502XXXX"><amx:Usecase>WIFIACTIVATE</amx:Usecase><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></amx:SetPrepaidMobile></cai3:MOAttributes></cai3:Set></soapenv:Body></soapenv:Envelope>
+
+[3] OK (WIFIACTIVATE) msisdn=50258422202 / imsi=704012086846130 — 0.02s [2025-10-08 09:52:15.670]
+HTTP 200
+HTTP/1.1 100 Continue
+
+HTTP/1.1 200 OK
+Content-Type: text/xml;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Frame-Options: DENY
+Set-Cookie: JSESSIONID=gadbei9by2nv1agfgalcl9a7u;Path=/CAI3G1.2
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+
+<?xml version='1.0' encoding='UTF-8'?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"><S:Body><ns3:AsyncAck xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/async/" xmlns:ns4="http://www.w3.org/2005/08/addressing"><ackCode>0</ackCode><ackMessage>The request was queued successfully</ackMessage></ns3:AsyncAck></S:Body></S:Envelope>
+
+[4] msisdn=50251369274 / imsi=704012079703851 → WIFIACTIVATE [2025-10-08 09:52:17.695]
+XML (WIFIACTIVATE):
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/"><soapenv:Header><add:Security><add:UsernameToken><add:Username>EmaCmdGT</add:Username><add:Password>EmaCmdGT@1</add:Password></add:UsernameToken></add:Security><add:MessageID>50251369274704012079703851</add:MessageID><cai3:Context>50251369274704012079703851</cai3:Context></soapenv:Header><soapenv:Body><cai3:Set><cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType><cai3:MOId><cai3:OrderId>50251369274704012079703851</cai3:OrderId><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></cai3:MOId><cai3:MOAttributes><amx:SetPrepaidMobile imsi="XXXXX" msisdn="502XXXX"><amx:Usecase>WIFIACTIVATE</amx:Usecase><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></amx:SetPrepaidMobile></cai3:MOAttributes></cai3:Set></soapenv:Body></soapenv:Envelope>
+
+[4] OK (WIFIACTIVATE) msisdn=50251369274 / imsi=704012079703851 — 0.02s [2025-10-08 09:52:17.695]
+HTTP 200
+HTTP/1.1 100 Continue
+
+HTTP/1.1 200 OK
+Content-Type: text/xml;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Frame-Options: DENY
+Set-Cookie: JSESSIONID=p1t0mp8jhoe56q1br0q0u43w;Path=/CAI3G1.2
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+
+<?xml version='1.0' encoding='UTF-8'?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"><S:Body><ns3:AsyncAck xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/async/" xmlns:ns4="http://www.w3.org/2005/08/addressing"><ackCode>0</ackCode><ackMessage>The request was queued successfully</ackMessage></ns3:AsyncAck></S:Body></S:Envelope>
+
+[5] msisdn=50247000920 / imsi=704012052058270 → WIFIACTIVATE [2025-10-08 09:52:19.714]
+XML (WIFIACTIVATE):
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/"><soapenv:Header><add:Security><add:UsernameToken><add:Username>EmaCmdGT</add:Username><add:Password>EmaCmdGT@1</add:Password></add:UsernameToken></add:Security><add:MessageID>50247000920704012052058270</add:MessageID><cai3:Context>50247000920704012052058270</cai3:Context></soapenv:Header><soapenv:Body><cai3:Set><cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType><cai3:MOId><cai3:OrderId>50247000920704012052058270</cai3:OrderId><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></cai3:MOId><cai3:MOAttributes><amx:SetPrepaidMobile imsi="XXXXX" msisdn="502XXXX"><amx:Usecase>WIFIACTIVATE</amx:Usecase><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></amx:SetPrepaidMobile></cai3:MOAttributes></cai3:Set></soapenv:Body></soapenv:Envelope>
+
+[5] OK (WIFIACTIVATE) msisdn=50247000920 / imsi=704012052058270 — 0.02s [2025-10-08 09:52:19.714]
+HTTP 200
+HTTP/1.1 100 Continue
+
+HTTP/1.1 200 OK
+Content-Type: text/xml;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Frame-Options: DENY
+Set-Cookie: JSESSIONID=1a4cyo6nak23b1uv5qq8kmal40;Path=/CAI3G1.2
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+
+<?xml version='1.0' encoding='UTF-8'?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"><S:Body><ns3:AsyncAck xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/async/" xmlns:ns4="http://www.w3.org/2005/08/addressing"><ackCode>0</ackCode><ackMessage>The request was queued successfully</ackMessage></ns3:AsyncAck></S:Body></S:Envelope>
+
+[6] msisdn=50258788797 / imsi=704012085079530 → WIFIACTIVATE [2025-10-08 09:52:21.740]
+XML (WIFIACTIVATE):
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:add="http://www.w3.org/2005/08/addressing" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/" xmlns:asy="http://schemas.ericsson.com/async/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/"><soapenv:Header><add:Security><add:UsernameToken><add:Username>EmaCmdGT</add:Username><add:Password>EmaCmdGT@1</add:Password></add:UsernameToken></add:Security><add:MessageID>50258788797704012085079530</add:MessageID><cai3:Context>50258788797704012085079530</cai3:Context></soapenv:Header><soapenv:Body><cai3:Set><cai3:MOType>PrepaidMobile@http://schemas.ericsson.com/ma/CA/AMXCENAMMobilePrepaidGT/</cai3:MOType><cai3:MOId><cai3:OrderId>50258788797704012085079530</cai3:OrderId><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></cai3:MOId><cai3:MOAttributes><amx:SetPrepaidMobile imsi="XXXXX" msisdn="502XXXX"><amx:Usecase>WIFIACTIVATE</amx:Usecase><amx:msisdn>502XXXX</amx:msisdn><amx:imsi>XXXXX</amx:imsi></amx:SetPrepaidMobile></cai3:MOAttributes></cai3:Set></soapenv:Body></soapenv:Envelope>
+
+[6] OK (WIFIACTIVATE) msisdn=50258788797 / imsi=704012085079530 — 0.03s [2025-10-08 09:52:21.740]
+HTTP 200
+HTTP/1.1 100 Continue
+
+HTTP/1.1 200 OK
+Content-Type: text/xml;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Frame-Options: DENY
+Set-Cookie: JSESSIONID=16b319ah86aocdge093avted;Path=/CAI3G1.2
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+
+<?xml version='1.0' encoding='UTF-8'?><S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"><S:Body><ns3:AsyncAck xmlns:ns2="http://schemas.ericsson.com/cai3g1.2/" xmlns:ns3="http://schemas.ericsson.com/async/" xmlns:ns4="http://www.w3.org/2005/08/addressing"><ackCode>0</ackCode><ackMessage>The request was queued successfully</ackMessage></ns3:AsyncAck></S:Body></S:Envelope>
+
+[2025-10-08 09:52:23.769] Proceso detenido por el usuario

@@ -148,53 +148,59 @@
       <div class="col-lg-10">
         <div class="card shadow-lg mb-5">
           <div class="card-header bg-primary text-white py-3">
-            <h3 class="mb-0"><i class="fas fa-satellite-dish me-2"></i>Envío Masivo de Create FNR PT3 Móvil GT XML SOAP EPAP</h3>
+            <h3 class="mb-0"><i class="fas fa-satellite-dish me-2"></i>Envío Masivo de Bajas Modems Internet HFC CENAM XML SOAP</h3>
           </div>
           <div class="card-body p-4">
             <form id="formulario" action="procesar.php" method="POST" enctype="multipart/form-data" target="iframe_oculto">
               <div class="row g-3">
                 <div class="col-md-6">
-                  <label class="form-label fw-bold">1. Endpoint SOAP:</label>
-                  <select name="endpoint" id="endpoint_select" class="form-select" required>
+                  <label class="form-label fw-bold">1. Seleccione el Endpoint SOAP:</label>
+                  <select name="endpoint_select" id="endpoint_select" class="form-select" onchange="toggleCustomEndpoint()">
                     <option value="">Seleccione un endpoint</option>
-                    <option value="http://172.20.190.94:8080/CAI3G1.2/services/CAI3G1.2/async">EDAGT - Guatemala</option>
+                    <option value="http://172.20.11.73:8080/CAI3G1.2/services/CAI3G1.2/async">EDA GT</option>
+                    <option value="http://172.24.80.134:8080/CAI3G1.2/services/CAI3G1.2/async">EDA SV</option>
+                    <option value="http://172.20.11.41:8080/CAI3G1.2/services/CAI3G1.2/async">EDA HN</option>
+                    <option value="http://172.24.80.138:8080/CAI3G1.2/services/CAI3G1.2/async">EDA NI</option>
+                    <option value="http://172.24.80.142:8080/CAI3G1.2/services/CAI3G1.2/async">EDA CR</option>
+                    <option value="http://172.24.80.146:8080/CAI3G1.2/services/CAI3G1.2/async">EDA STBY en SV(Atiende a GT Y HN)</option>
+                    <option value="http://172.20.11.105:8080/CAI3G1.2/services/CAI3G1.2/async">EDA STBY en GT(Atiende a SV, NI, CR )</option>
+                    <option value="otro">Otro (especificar)</option>
                   </select>
+                  <input type="text" name="endpoint" id="endpoint_custom" class="form-control mt-2" style="display:none;" placeholder="Ingrese endpoint personalizado...">
                 </div>
-
+                
                 <div class="col-md-6">
-                  <label class="form-label fw-bold">2. Usuario SOAP:</label>
-                  <input type="text" name="usuario" class="form-control" required placeholder="Ej: TuUsuario">
-                  <label class="form-label fw-bold mt-2">3. Contraseña SOAP:</label>
-                  <input type="password" name="contrasena" class="form-control" required placeholder="Contraseña SOAP">
-                </div>
-
-                <div class="col-md-6">
-                  <label class="form-label fw-bold">4. Seleccione el país:</label>
-                  <select name="pais" id="pais_select" class="form-select">
-                    <option value="Guatemala" selected>Guatemala</option>
+                  <label class="form-label fw-bold">2. Seleccione el Usuario SOAP:</label>
+                  <select name="usuario_select" id="usuario_select" class="form-select" onchange="autocompletarCredenciales()">
+                    <option value="">Seleccione un usuario</option>
+                    <option value="GT">GT - EmaCmdGT</option>
+                    <option value="SV">SV - EmaCmdSV</option>
+                    <option value="HN">HN - EmaCmdHN</option>
+                    <option value="NI">NI - EmaSiareNI</option>
+                    <option value="CR">CR - eocUser</option>
                   </select>
+                  <input type="hidden" name="usuario" id="usuario_real">
+                  <input type="hidden" name="contrasena" id="contrasena_real">
                 </div>
-
+                
                 <div class="col-md-6">
-                  <label class="form-label fw-bold">5. Seleccione un Archivo (.csv,.txt):</label>
+                  <label class="form-label fw-bold">3. Seleccione un Archivo (.csv,.txt):</label>
                   <input type="file" name="archivo" class="form-control" required accept=".csv,.txt">
-                  <small class="text-warning form-label fw-bold">Formato requerido: Número (Sin Encabezado)</small>
+                  <small class="text-muted">Formato requerido: smartcard, serial</small>
                 </div>
-
+                
                 <div class="col-md-6">
                   <label class="form-label fw-bold">Tiempo entre peticiones (ms):</label>
-                  <select name="delay" class="form-select" onchange="actualizarDelay(this.value)">
-                    <option value="1000" selected>1,000 ms</option>
-                    <option value="3000">3,000 ms</option>
-                    <option value="5000">5,000 ms</option>
-                  </select>
-                  <small class="text-muted">Retraso entre llamadas SOAP.</small>
+                  <input type="number" name="delay" class="form-control" value="5000" min="100" step="100" onchange="actualizarDelay(this.value)">
                 </div>
-
                 <div class="col-md-6">
                   <label class="form-label fw-bold">Número de hilos (conexiones simultáneas):</label>
                   <select name="threads" class="form-select">
-                    <option value="1" selected>1 hilo</option>
+                    <option value="1"selected>1 hilo</option>
+                    <option value="5">5 hilos</option>
+                    <option value="10">10 hilos</option>
+                    <option value="20">20 hilos</option>
+                    <option value="50">50 hilos</option>
                   </select>
                   <small class="text-muted">Cuántas peticiones SOAP enviarás en paralelo</small>
                 </div>
@@ -204,7 +210,7 @@
                   <div id="status-display" class="badge bg-secondary">Inactivo</div>
                 </div>
               </div>
-
+              
               <div class="mt-4 text-center">
                 <button type="button" onclick="iniciarEnvio()" id="main-start-btn" class="btn btn-success btn-lg">
                   <i class="fas fa-play-circle me-2"></i>Iniciar Envío Masivo
@@ -213,7 +219,7 @@
             </form>
           </div>
         </div>
-
+        
         <div class="card shadow mb-4" id="progress-card" style="display: none;">
           <div class="card-header py-3 d-flex justify-content-between align-items-center">
             <h6 class="m-0 font-weight-bold text-primary">Progreso del Envío</h6>
@@ -249,7 +255,7 @@
             </div>
           </div>
         </div>
-
+        
         <iframe name="iframe_oculto" id="iframe_oculto" style="display:none;"></iframe>
       </div>
     </div>
@@ -263,12 +269,13 @@
 
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
+  
+  <script>
     // Variables globales
     let estadoEnvio = 'inactivo';
     let logFileName = '';
     let totalRegistros = 0;
-    let delayMs = 3000; // Valor por defecto coincidente con el select
+    let delayMs = 5000;
     let intervaloEstimado;
     let estadoIntervalo;
 
@@ -361,9 +368,11 @@
       clearInterval(intervaloEstimado);
       clearInterval(estadoIntervalo);
       
+      // Actualizar estado
       estadoEnvio = 'inactivo';
       actualizarEstadoUI();
       
+      // Mostrar botón de descarga
       document.getElementById('download-btn').style.display = 'inline-block';
     }
 
@@ -384,8 +393,7 @@
 
     // Función para actualizar el delay
     function actualizarDelay(valor) {
-      const allowedDelays = [1000, 2000, 3000, 5000];
-      delayMs = allowedDelays.includes(parseInt(valor)) ? parseInt(valor) : 3000;
+      delayMs = parseInt(valor) || 5000;
       calcularTiempoFinalizacion();
     }
 
@@ -394,12 +402,12 @@
       const archivoInput = document.querySelector('input[name="archivo"]');
       const formulario = document.getElementById('formulario');
       
-      const usuarioOK = document.querySelector('input[name="usuario"]').value.trim() !== '';
-      const contrasenaOK = document.querySelector('input[name="contrasena"]').value.trim() !== '';
-      const endpointOK = document.getElementById('endpoint_select').value.trim() !== '';
+      const usuarioOK = document.getElementById('usuario_real').value != '';
+      const endpointOK = document.getElementById('endpoint_select').value != '' || 
+                         document.getElementById('endpoint_custom').value != '';
       
-      if (!usuarioOK || !contrasenaOK || !endpointOK) {
-        showToast("Debe ingresar usuario, contraseña y seleccionar un endpoint", "error");
+      if (!usuarioOK || !endpointOK) {
+        showToast("Debe seleccionar un usuario y un endpoint antes de iniciar", "error");
         return;
       }
       
@@ -408,9 +416,11 @@
         return;
       }
       
+      // Limpiar estados previos
       fetch('control.php?accion=limpiar')
         .then(response => response.text())
-        .then(() => {
+        .then(msg => {
+          // Mostrar sección de progreso
           document.getElementById('progress-card').style.display = 'block';
           document.getElementById('progress-bar').style.width = '0%';
           document.getElementById('progress-text').textContent = '0% completado';
@@ -418,12 +428,17 @@
           document.getElementById('console-output').innerHTML = '';
           document.getElementById('download-btn').style.display = 'none';
           
+          // Enviar el formulario
           formulario.submit();
           
+          // Actualizar estado
           estadoEnvio = 'activo';
           actualizarEstadoUI();
           
+          // Iniciar verificación de estado
           estadoIntervalo = setInterval(verificarEstado, 2000);
+          
+          // Iniciar actualización del tiempo estimado
           intervaloEstimado = setInterval(calcularTiempoFinalizacion, 1000);
         })
         .catch(err => {
@@ -493,6 +508,39 @@
           break;
       }
     }
+
+    // Toggle para endpoint personalizado
+    function toggleCustomEndpoint() {
+      const sel = document.getElementById("endpoint_select");
+      const custom = document.getElementById("endpoint_custom");
+      
+      if (sel.value === "otro") {
+        custom.style.display = "block";
+        custom.required = true;
+      } else {
+        custom.style.display = "none";
+        custom.required = false;
+        custom.value = sel.value;
+      }
+    }
+    
+    // Autocompletar credenciales
+    function autocompletarCredenciales() {
+      const sel = document.getElementById("usuario_select").value;
+      let usuario = "", pass = "";
+      
+      switch(sel) {
+        case "GT": usuario = "EmaCmdGT"; pass = "EmaCmdGT@1"; break;
+        case "SV": usuario = "EmaCmdSV"; pass = "EmaCmdSV@1"; break;
+        case "HN": usuario = "EmaCmdHN"; pass = "EmaCmdHN@1"; break;
+        case "NI": usuario = "EmaSiareNI"; pass = "EmaSiareNI@1"; break;
+        case "CR": usuario = "eocUser"; pass = "eocUser@claro1"; break;
+      }
+      
+      document.getElementById("usuario_real").value = usuario;
+      document.getElementById("contrasena_real").value = pass;
+    }
+    
     // Función para pausar el envío
     function pausarEnvio() {
       fetch('control.php?accion=pausar')
@@ -539,6 +587,7 @@
       const bsToast = new bootstrap.Toast(confirmToast);
       bsToast.show();
       
+      // Eliminar el toast después de ocultarlo
       confirmToast.addEventListener('hidden.bs.toast', () => {
         confirmToast.remove();
       });
@@ -559,6 +608,8 @@
           actualizarEstadoUI();
           clearInterval(intervaloEstimado);
           clearInterval(estadoIntervalo);
+          
+          // Forzar detención del proceso
           document.getElementById('iframe_oculto').src = 'about:blank';
         })
         .catch(err => showToast('Error al detener: ' + err, 'error'));
@@ -581,6 +632,7 @@
     
     // Inicialización
     document.addEventListener('DOMContentLoaded', function() {
+      // Cargar tema guardado
       const savedTheme = localStorage.getItem('theme') || 'dark';
       const html = document.documentElement;
       const themeIcon = document.querySelector('.theme-toggle i');
@@ -593,11 +645,14 @@
         themeIcon.classList.replace('fa-sun', 'fa-moon');
       }
       
+      // Inicializar tooltips
       new bootstrap.Tooltip(document.querySelector('[data-bs-toggle="tooltip"]'));
       
-      const delaySelect = document.querySelector('select[name="delay"]');
-      if (delaySelect) delayMs = parseInt(delaySelect.value);
+      // Inicializar componentes
+      toggleCustomEndpoint();
+      autocompletarCredenciales();
       
+      // Inicializar barra de progreso
       document.getElementById('progress-bar').style.width = '0%';
     });
 

@@ -1,0 +1,2949 @@
+* <url> malformed
+* Closing connection -1
+* <url> malformed
+* Closing connection -1
+* Hostname was NOT found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#42)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=v5ewatapbysw1cuayv7qmkamn;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 42
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#43)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1h9xvg9edq3y91f0qtvlzlrkie;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 43
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#44)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1q5tnwmrg0g331e4btwsuk2jza;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 44
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#45)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=gzbauqdj4u281jywj36c3yqtd;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 45
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#46)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1r35cuje489861kld7lw01x7pd;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 46
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#47)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1xnt8arwfdhrl1xfj7n3ie2vn2;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 47
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#48)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=je1fu305hhdx10yc8ga9cgd7b;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 48
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#49)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1e6z8m42843q61exqdbnntx6lk;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 49
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#50)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1gmxbm7ji2xrr1lvjlbdrxsl1w;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 50
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#51)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=10w0ejc93pmf51casngx350p7j;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 51
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#52)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=cmumgdmkheay1qqi21snl7xie;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 52
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#53)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=rrcx71f309tf8jerq4sf9l6k;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 53
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#54)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=j0uotb9ll2mp46hogr657m7o;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 54
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#55)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=l29zsg9ns0y31q526w7g4k7x2;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 55
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#56)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=4438dpo19apu6z63e7aywgbv;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 56
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#57)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=18t3k4ckoc3pp1atrgrah8cwt9;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 57
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#58)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=bejaoq2wbwvz1f7mz1lbiqh0o;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 58
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#59)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=ef3a8ytr5w8m1i2rjnrtq2kl9;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 59
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#60)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=ksr5rb9vdhgmaipv91smzrdu;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 60
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#61)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=357j7ozbi5ux1kzoqwqf8w82b;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 61
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#62)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1mnf37dpmrre8ff0lhngfsruc;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 62
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#63)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=mx1tbfa9nl2q148wlilgz0d47;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 63
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#64)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=qht1kx5je14x1eco22fl9kbgn;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 64
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#65)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1klzw5fci57icuoilx788aeoe;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 65
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#66)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1nf32v1d5r2d11kwdrm3n8al3t;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 66
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#67)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=l65adtodh4nfpz1fwnbj04kv;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 67
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#68)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=ajm95myhp86a16ixgmcyqpaf0;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 68
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#69)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1ihj4b46ar5xs17qis7ee6gyel;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 69
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#70)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1j44bpd4orzde1ac7pkohqddi9;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 70
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#71)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=4eyk2g478hgfsghdk00jxd99;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 71
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#72)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=m54to88iwdz7z3c46lbsx0en;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 72
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#73)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1mhmffy44s2471lvusd80xy3hn;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 73
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#74)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=mbrwl7rrgklqexbsx6oobf31;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 74
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#75)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1280r5wpy2aobwmwt2ffcdsjb;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 75
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#76)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1dg5ocvbq8wt7iz4yz0cq67fx;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 76
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#77)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=5d2imlh8rx871kepicvefquqw;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 77
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#78)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=10lba8vfkpf8pvdx9mswm38lb;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 78
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#79)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1kzspzbr0ynu31eu2hat4ggtf9;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 79
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#80)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=liy0139ij1ww10uilqj8hn8x4;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 80
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#81)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1qzh0ky8skpz10qqs8v5c0rdm;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 81
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#82)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=cjtgfa803anr4t5p1at2l997;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 82
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#83)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1qvbwl75zlk4kp73hfjvcocnz;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 83
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#84)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=9lb2apy5im8r19znkl2ny9ddj;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 84
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#85)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1cs3jvdwuxu84mbi9dmpostxl;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 85
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#86)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=2d2ga062gw0v600ed87lm5g8;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 86
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#87)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1rfwi7hogw6tfzp2e3wnwo9hj;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 87
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#88)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=vgp4o9839ph91qb77khrheu9n;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 88
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#89)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=85v9o0g87aqb1i8yyv9re6c51;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 89
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#90)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=aj9czymm00uc1pqmp5k5apoyw;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 90
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#91)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1lbaizjnv59glnheyz4sqaogn;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 91
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#92)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=38sov94qd21hxl9njexzvjaa;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 92
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#93)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=hsav7wc5zrcg1ri2nppt0lkin;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 93
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#94)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1787bfde4dow21j4eae6mzlp8k;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 94
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#95)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=13bd4lt3tznu51jcmja18azg6m;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 95
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#96)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1l7iei499y1bj1q2cn56a4zx9;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 96
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#97)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1r0qfv6asibehtofl5uk4kznt;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 97
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#98)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=zywpmbt9zwf03ienpm4qy5a1;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 98
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#99)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1vbfpdrivny6tjpjau1j114gq;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 99
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#100)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=12pufypk8cu019xr4pbpkcrg7;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 100
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#101)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1mdlqowpiclm71ruqoc3sj3dne;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 101
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#102)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=krgf4bxwz8dco4qjiotbwo9c;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 102
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#103)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=p025skakynd6pw6heqjuuprz;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 103
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#104)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=5jc7i34czfdw1bbnqu9b6mp5x;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 104
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#105)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=e07dfaakc7tc70sjxwknhxrx;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 105
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#106)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=co9tlxt10vegwr752cd6slzi;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 106
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#107)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1d0u8r9wk092738y5r5zttntv;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 107
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#108)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1okwt6inh9yqn2k0kimscm34s;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 108
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#109)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1k3ll529sw6uxe8v4u7080c46;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 109
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#110)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=14r1lw5cf8sxu11n77oo8gbe5o;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 110
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#111)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=d7gk7ne8afvr1be3o2c8aj2lm;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 111
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#112)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1aujk6jzjtktu16piy9hpz2pby;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 112
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#113)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=5uswkn9rgtsx19tcj49216lb;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 113
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#114)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1xmcgjfz252vc8upb0ue0yvha;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 114
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#115)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=tcalrgsg1fzxt11gnvu8cbjn;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 115
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#116)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1mza0xxfsmy0l2dgx4gfzhj2o;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 116
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#117)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=togmexobosmqatowx9otu8af;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 117
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#118)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1hlnjbw0kqvb9p6llpano25ds;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 118
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#119)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=8alj7hq3vmjzwwkkd1cmlfr;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 119
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#120)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=wd7y87kjkx90rkmeop8v0dgx;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 120
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#121)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1lvcigam1vzha9rr1obyr4o3w;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 121
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#122)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=rsqv2wpspwdm8fpax0xkj193;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 122
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#123)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=137c7a2igabqea82ch73rgt43;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 123
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#124)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=7xpp2uvcmvh6142md0inbtja9;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 124
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#125)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1fgzdb8y2ueli1lfwdqz7a1pnc;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 125
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#126)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1rvtn65t8p95k11lvydo59ykse;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 126
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#127)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1jiazmhgw9z9omo1liduktjkf;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 127
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#128)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1n5dbootgf7l9l2jxo9f1gi0f;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 128
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#129)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1o02dguft68xgt42k5m90qld5;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 129
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#130)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=3f5jjctjns091nmjb0cp9g0uc;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 130
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#131)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=fntinssvzdzsloszmqfrwf8g;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 131
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#132)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=5g85ze59vcs3t34bu63gaico;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 132
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#133)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=u7xmk3g1fwvd1dyv448378qqv;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 133
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#134)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=s39ew7hvdgm55y1vpbusquuq;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 134
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#135)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=tzmnifoc43oo19hgfpctlv4uu;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 135
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#136)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1iwdtp8fwl2v1ydaku0ywc8hq;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 136
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#137)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=n5ljfhc9bca78cbc29lprull;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 137
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#138)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1p477sbbuysto1jo48pw8zsis8;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 138
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#139)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1ae3g26jvcoecprzpt88kbemz;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 139
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#140)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=h63mjginltdr1st3zr51mmlvg;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 140
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#141)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=18g2qhdj0x8pd6b2s695ze09p;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 141
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#142)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=dvz699ww1wway1gz5engs5qe;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 142
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#143)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1r2mvrg58wh1acyvrdxpxpzc8;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 143
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#144)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1i264s0oofygf1nmgjavd5c2k;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 144
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#145)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1wgjlhqw96esbjhba3ul3tslg;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 145
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#146)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=oinesqavpbme1nna3srmxthbt;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 146
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#147)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=zcrds3zcahm71o7m5jk7d9unm;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 147
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#148)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1ch8utxjyh2bm14rch08z7643u;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 148
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#149)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=lagi0ody5oxn1gvsdye0qgahk;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 149
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#150)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1l2r7zbkvnk4illl7aqevvknf;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 150
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#151)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=17ilacy2pw3c1xywi53smrg5k;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 151
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#152)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=v7ayn25lh24n2kcg31tp1ez;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 152
+* <url> malformed
+* Closing connection -1
+* <url> malformed
+* Closing connection -1
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#153)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=2isficitv7ydqrmcoeejxess;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 153
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#154)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=jddroh0kkqgm12e7icvdf9xl0;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 154
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#155)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=6f9drtwd2e0q16iyeb4osmrqa;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 155
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#156)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=q7u0xehqgnqxwzprik3lzrzk;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 156
+* Hostname was found in DNS cache
+* Hostname in DNS cache was stale, zapped
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#157)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=is9hgvr0wai61m8h3ydwjpl59;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 157
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#158)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1egyffwx27x7e1f9waufh7bxl8;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 158
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#159)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1bau9m1qnp2epb3yggt8mnjhi;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 159
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#160)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=r4rucd4i6e3lrgve6dt4ww4q;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 160
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#161)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=lzgm7ttavs361qofgdua7rva4;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 161
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#162)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1muqfhcnz2fizxgqnb7l6k94i;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 162
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#163)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=lp5j7hzu46ws1kcpnpz3z4ask;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 163
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#164)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1js9qmktwsle8tyhegq62xsgg;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 164
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#165)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=evqedgomlcgv20ph43m8ecq8;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 165
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#166)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1f4n7f3d55amkanxe35bebpw7;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 166
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#167)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1x73gql2djk1m1hk00bq6pzmed;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 167
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#168)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=7dmrj4q43glepnptqtmxu956;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 168
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#169)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1mxngnv2p4bni15m12gfw819nv;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 169
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#170)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1nhi9nnp60x5n1azcqek6adcsf;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 170
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#171)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1miki3v5m18k7us55bnad92in;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 171
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#172)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=wttl16f124dfyajyk0obubga;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 172
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#173)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=o7mbwgzr2ermmz703epe0wxy;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 173
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#174)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=w72t28xxm4ayw28y17ux3lco;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 174
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#175)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1b3sez7mrthbdn6ltabxhweuh;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 175
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#176)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1hl0xggb4076z1ee3qmuqet2j5;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 176
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#177)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=bkb8ihp3stemn1p4omtnwrgs;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 177
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#178)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=vymc2p6nt9kgun5z5dr2aijj;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 178
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#179)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=csr4b0cyy0ql16qzl0a726jll;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 179
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#180)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1im074cao4psp7ld7bycbsw67;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 180
+* Hostname was found in DNS cache
+*   Trying 172.20.190.94...
+* Connected to 172.20.190.94 (172.20.190.94) port 8080 (#181)
+> POST /CAI3G1.2/services/CAI3G1.2/async HTTP/1.1
+Host: 172.20.190.94:8080
+Accept: */*
+Content-Type: text/xml; charset=UTF-8
+SOAPAction: ""
+Connection: close
+Content-Length: 1415
+
+* upload completely sent off: 1415 out of 1415 bytes
+< HTTP/1.1 500 Server Error
+< Content-Type: text/xml;charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: close
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=1iips6kztopzfth5e9axtwk5j;Path=/CAI3G1.2
+< Expires: Thu, 01 Jan 1970 00:00:00 GMT
+< 
+* Closing connection 181

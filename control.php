@@ -45,7 +45,6 @@ switch ($accion) {
         
     case 'detener':
         if (file_put_contents('detener.txt', '1') !== false) {
-            // Limpiar posible archivo de pausa también
             if (file_exists('pausar.txt')) @unlink('pausar.txt');
             echo '🔴 Envío detenido correctamente';
         } else {

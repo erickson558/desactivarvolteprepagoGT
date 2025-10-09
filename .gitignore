@@ -6,7 +6,7 @@ config_autogit.json.tmp
 .cfg_*.tmp
 *.tmp
 log_autogit.txt
-autogit.exe
+*.exe
 *.pyc
 __pycache__/
 .venv/
@@ -14,3 +14,4 @@ venv/
 node_modules/
 .DS_Store
 Thumbs.db
+autogit.exe
